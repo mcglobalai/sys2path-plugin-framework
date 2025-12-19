@@ -1,0 +1,5 @@
+{
+  "name": "CKG - Context Knowledge Graph",
+  "description": "A Chrome extension capability demonstration for capturing AI conversations, generating knowledge graphs, and managing context via a split-view workbench.",
+  "requestFramePermissions": []
+}
